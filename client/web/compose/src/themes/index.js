@@ -1,2 +1,2 @@
 // eslint-disable-next-line
-import(/* webpackChunkName: 'corteza-base' */ './corteza-base')
+import(/* webpackChunkName: 'koel-base' */ './koel-base')

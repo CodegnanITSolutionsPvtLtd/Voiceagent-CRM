@@ -33,7 +33,7 @@ export default new Vue({
     routes,
   }),
   i18n: i18n(Vue,
-    { app: 'corteza-webapp-compose' },
+    { app: 'koel-ai-webapp-compose' },
     'block',
     'chart',
     'field',

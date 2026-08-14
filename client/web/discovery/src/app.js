@@ -119,7 +119,7 @@ export default (options = {}) => {
     router,
     store,
     i18n: i18n(Vue,
-      { app: 'corteza-webapp-discovery' },
+      { app: 'koel-ai-webapp-discovery' },
       'general',
       'notification',
       'notifications',

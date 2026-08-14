@@ -99,8 +99,8 @@ editor:
 
       type:
         label: Connection and parameter type
-        placeholder: corteza::dal:connection:dsn
-        description: Type of the connection and parameter, e.g. corteza::dal:connection:dsn
+        placeholder: koelai::dal:connection:dsn
+        description: Type of the connection and parameter, e.g. koelai::dal:connection:dsn
 
       params:
         label: Connection parameters

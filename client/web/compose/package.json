@@ -1,6 +1,6 @@
 {
-  "name": "corteza-webapp-compose",
-  "description": "Corteza Compose WebApp",
+  "name": "koel-ai-webapp-compose",
+  "description": "Koel AI Compose WebApp",
   "version": "2024.9.9-hotfix.1",
   "license": "Apache-2.0",
   "contributors": [

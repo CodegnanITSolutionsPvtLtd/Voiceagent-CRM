@@ -1,7 +1,7 @@
 editor:
   title: User Interface Settings
 
-  corteza-studio:
+  koel-ai-studio:
     title: Theming
     colorPicker: Choose a color
     sassNotInstalled: No dart-sass binaries were detected. For guidance on how to set it up, refer to

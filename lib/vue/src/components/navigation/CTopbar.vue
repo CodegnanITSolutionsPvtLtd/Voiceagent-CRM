@@ -71,7 +71,7 @@
         <b-dropdown-item
           v-if="!settings.hideForumLink"
           data-test-id="dropdown-helper-forum"
-          href="https://forum.cortezaproject.org/"
+          href="https://support.koelai.com/"
           target="_blank"
         >
           {{ labels.helpForum }}
@@ -89,7 +89,7 @@
         <b-dropdown-item
           v-if="!settings.hideFeedbackLink"
           data-test-id="dropdown-helper-feedback"
-          href="mailto:info@cortezaproject.org"
+          href="mailto:support@koelai.com"
           target="_blank"
         >
           {{ labels.helpFeedback }}
@@ -272,7 +272,7 @@ export default {
     documentationURL () {
       /* eslint-disable no-undef */
       const [year, month] = VERSION.split('.')
-      return `https://docs.cortezaproject.org/corteza-docs/${year}.${month}/index.html`
+      return `https://docs.koelai.com/${year}.${month}/index.html`
     },
 
     helpLinks () {

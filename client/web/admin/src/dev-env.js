@@ -32,7 +32,7 @@ export default new Vue({
     routes,
   }),
   i18n: i18n(Vue,
-    { app: 'corteza-webapp-admin' },
+    { app: 'koel-ai-webapp-admin' },
     'admin',
     'dashboard',
     'navigation',

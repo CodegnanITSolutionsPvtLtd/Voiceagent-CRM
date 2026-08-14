@@ -123,7 +123,7 @@ export default (options = {}) => {
     router,
     store,
     i18n: i18n(Vue,
-      { app: 'corteza-webapp-privacy' },
+      { app: 'koel-ai-webapp-privacy' },
       'dashboard',
       'data-overview',
       'general',

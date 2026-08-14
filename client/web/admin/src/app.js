@@ -181,7 +181,7 @@ export default (options = {}) => {
     router,
     store,
     i18n: i18n(Vue,
-      { app: 'corteza-webapp-admin' },
+      { app: 'koel-ai-webapp-admin' },
       'admin',
       'automation.scripts',
       'automation.sessions',

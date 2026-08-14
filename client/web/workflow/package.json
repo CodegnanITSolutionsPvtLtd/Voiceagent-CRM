@@ -1,6 +1,6 @@
 {
-  "name": "corteza-webapp-workflow",
-  "description": "Corteza Workflow WebApp",
+  "name": "koel-ai-webapp-workflow",
+  "description": "Koel AI Workflow WebApp",
   "version": "2024.9.9-hotfix.1",
   "license": "Apache-2.0",
   "private": true,
