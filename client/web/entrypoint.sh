@@ -19,9 +19,9 @@ else
         echo "${CONFIGJS}" > "$prefix/config.js"
       else
         # Try to guess where the API is located by using DOMAIN or VIRTUAL_HOST and prefix it with "api."
-        API_HOST=${API_HOST:-"api.${VIRTUAL_HOST:-"${DOMAIN:-"local.cortezaproject.org"}"}"}
+        API_HOST=${API_HOST:-"api.${VIRTUAL_HOST:-"${DOMAIN:-"local.koel-aiproject.org"}"}"}
         API_BASEURL=${API_FULL_URL:-"//${API_HOST}"}
-        DISCOVERY_BASEURL=${DISCOVERY_BASE_URL:-"//discovery.local.cortezaproject.org"}
+        DISCOVERY_BASEURL=${DISCOVERY_BASE_URL:-"//discovery.local.koel-aiproject.org"}
 
         echo "window.CortezaAPI = '${API_BASEURL}'" > "$prefix/config.js"
         echo "window.CortezaDiscoveryAPI = '${DISCOVERY_BASEURL}'" >> "$prefix/config.js"

@@ -1,16 +1,16 @@
 # Security
 
-At Corteza, the security of our products and services is important to us.
+At Koel AI, the security of our products and services is important to us.
 All of our source code repositories are managed through GitHub organisations.
-Here is the list of [Corteza Repositories](https://github.com/orgs/cortezaproject/repositories)
+Here is the list of [Koel AI Repositories](https://github.com/CodegnanITSolutionsPvtLtd/)
 
-If you believe you have found a security vulnerability in any Corteza repository, please report it to us as described below.
+If you believe you have found a security vulnerability in any Koel AI repository, please report it to us as described below.
 
 ## Reporting Security Issues
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please send email to [info@cortezaproject.org](mailto:info@cortezaproject.org).
+Instead, please send email to [support@koelai.com](mailto:support@koelai.com).
 
 You should receive a response within 24 business hours. If for some reason you do not,
 please follow up via email to ensure we received your original message. 
@@ -34,4 +34,4 @@ We prefer all communications to be in English.
 
 ## Policy
 
-[Corteza Privacy Policy](https://cortezaproject.org/privacy-policy/)
+[Koel AI Privacy Policy](https://koelai.com/privacy-policy/)

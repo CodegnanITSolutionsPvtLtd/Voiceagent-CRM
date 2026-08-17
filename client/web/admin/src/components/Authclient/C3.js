@@ -8,7 +8,7 @@ const props = {
     handle: 'corteza-webapp',
     meta: {
       description: '',
-      name: 'Corteza Web Applications',
+      name: 'Koel CRM Web Applications',
     },
   },
   roles: [],

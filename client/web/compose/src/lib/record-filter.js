@@ -4,9 +4,9 @@ export const nonQueryableFieldNames = ['recordID']
 export const nonQueryableFieldKinds = ['Number', 'Record', 'User', 'Bool', 'DateTime', 'File', 'Geometry']
 
 /**
- * Escapes special characters for Corteza QL string literals
+ * Escapes special characters for Koel CRM QL string literals
  *
- * Corteza QL uses backslash-based escaping within string literals (delimited by single quotes).
+ * Koel CRM QL uses backslash-based escaping within string literals (delimited by single quotes).
  * The QL lexer recognizes only two escape sequences:
  * - \' for single quote
  * - \\ for backslash

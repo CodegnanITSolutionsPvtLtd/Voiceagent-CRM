@@ -145,7 +145,7 @@ export default {
       this.consumers = [
         { value: 'store', text: 'Store' },
         { value: 'eventbus', text: 'Eventbus' },
-        { value: 'corteza', text: 'Corteza' },
+        { value: 'corteza', text: 'Koel AI' },
         { value: 'redis', text: 'Redis' },
       ]
 

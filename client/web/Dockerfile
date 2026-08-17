@@ -2,7 +2,7 @@
 FROM alpine:3 as build-stage
 
 ARG VERSION=2022.9.0
-ARG CORTEZA_CLIENT_WEB_AIO_PKG=https://releases.cortezaproject.org/files/corteza-webapp-${VERSION}.tar.gz
+ARG CORTEZA_CLIENT_WEB_AIO_PKG=https://releases.koel-aiproject.org/files/koel-ai-webapp-${VERSION}.tar.gz
 
 # Download package
 ADD $CORTEZA_CLIENT_WEB_AIO_PKG /tmp

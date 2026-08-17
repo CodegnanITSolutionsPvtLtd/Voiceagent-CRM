@@ -293,7 +293,7 @@ export default {
     installSassDocs () {
       // eslint-disable-next-line no-undef
       const [year, month] = VERSION.split('.')
-      return `https://docs.cortezaproject.org/corteza-docs/${year}.${month}/integrator-guide/corteza-studio/index.html`
+      return `https://docs.koelai.com/${year}.${month}/integrator-guide/corteza-studio/index.html`
     },
   },
 

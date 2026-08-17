@@ -117,7 +117,7 @@ export default {
   methods: {
     items () {
       const set = [
-        { federationID: '1', name: 'ACME France', url: 'https://corteza.acme.fr', location: 'France', ownership: 'ACME SARL', createdBy: 'John Doe', createdAt: new Date() },
+        { federationID: '1', name: 'ACME France', url: 'https://crm.acme.fr', location: 'France', ownership: 'ACME SARL', createdBy: 'John Doe', createdAt: new Date() },
       ]
 
       const filter = {
