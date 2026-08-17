@@ -9,7 +9,7 @@ pipeline {
   }
 
   environment {
-    DIR    = '/data/koel-crm'
+    DIR    = '/data/corteza'
     HEALTH = 'http://127.0.0.1:5240/healthcheck'
   }
 
